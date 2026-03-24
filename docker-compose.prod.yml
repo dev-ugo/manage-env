@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      target: production
+    env_file: .env.prod
+    ports:
+      - "3002:3002"
+    restart: unless-stopped
